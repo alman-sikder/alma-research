@@ -1,0 +1,884 @@
+{
+  "announcement": {
+    "active": true,
+    "text": "Spring/Summer 2027 Research Mentorship Cohort — Limited 1-on-1 spots for Grades 10–12 & Gap-Year Applicants.",
+    "ctaLabel": "Message Mentor Alman"
+  },
+  "mentor": {
+    "name": "Alman Sikder",
+    "title": "Lead Research Mentor · Meteorology, University of Dhaka",
+    "whatsappNumber": "8801581872622",
+    "heroHeadline": "Turn Curiosity Into Published Research — Without a Lab Budget.",
+    "heroSubheadline": "Visual, step-by-step research mentorship for Grades 10–12 students aiming for US & global admissions. Learn real methodology, build low-cost prototypes, and publish ethically.",
+    "philosophy": "You don't need a million-dollar university lab to do real science. I teach students to learn by researching—combining frugal engineering, rigorous controls, and clear storytelling. For niche fields outside my core domains, I bring in vetted peer specialists while personally overseeing methodology and publication.",
+    "credentials": [
+      { "label": "Stockholm Junior Water Prize", "detail": "Finalist & Seed Fund Winner" },
+      { "label": "CERN Beamline4School", "detail": "International Particle Physics Team" },
+      { "label": "Cambridge & TEIEE", "detail": "Published Lead Author" },
+      { "label": "SAT 1530 · IELTS 7.0", "detail": "Academic Benchmark" },
+      { "label": "University of Dhaka", "detail": "Meteorology · BUET/DU Refs" }
+    ]
+  },
+  "methodologies": [
+    {
+      "id": "quantitative",
+      "name": "Quantitative Research",
+      "shortName": "Quantitative",
+      "tagline": "Numbers, surveys, statistical testing & measurable correlations.",
+      "bestFor": "Economics, public health surveys, climate datasets, education & behavioral trends.",
+      "sampleTools": ["Google Forms / KoboToolbox", "Python (pandas, scipy)", "R / Jamovi", "Excel / Sheets"],
+      "flowchart": [
+        {
+          "id": "idea",
+          "step": 1,
+          "title": "Idea & Hypothesis",
+          "subtitle": "Frame a testable, measurable question",
+          "checklist": [
+            "Define independent (X) and dependent (Y) variables clearly",
+            "State a falsifiable null and alternative hypothesis",
+            "Confirm you can collect at least 60–100+ data points or use an open dataset"
+          ],
+          "paperExample": "Does daily commute time correlate with sleep deficit among Dhaka Grade 11–12 students?",
+          "dos": ["Pick a narrow, local population you can actually reach", "Use validated survey scales (e.g., Likert 1–5)"],
+          "donts": ["Don't ask vague 'Why do people feel...' questions", "Don't claim causation from a simple correlation"]
+        },
+        {
+          "id": "literature",
+          "step": 2,
+          "title": "Literature Review",
+          "subtitle": "Find the gap in existing numbers",
+          "checklist": [
+            "Read 10–15 peer-reviewed papers on Google Scholar / Semantic Scholar",
+            "Extract sample sizes, statistical tests, and instruments they used",
+            "Identify what has NOT been tested in your region or age group"
+          ],
+          "paperExample": "Reviewing 12 sleep-deprivation studies and noting none studied post-pandemic hybrid coaching schedules in South Asia.",
+          "dos": ["Keep a citation spreadsheet with DOI links", "Note limitations of prior studies—that's your gap"],
+          "donts": ["Never copy citations from AI without opening the PDF", "Don't summarize papers one by one; group by theme"]
+        },
+        {
+          "id": "methodology",
+          "step": 3,
+          "title": "Methodology & Sampling",
+          "subtitle": "Design unbiased data collection",
+          "checklist": [
+            "Choose sampling method (stratified, random, or convenience with disclosed bias)",
+            "Pilot-test your survey on 5–10 peers to fix confusing wording",
+            "Pre-register your statistical tests (t-test, ANOVA, Pearson/Spearman, regression)"
+          ],
+          "paperExample": "Stratified sample of 180 students across 3 schools, analyzed with Spearman rank correlation.",
+          "dos": ["Anonymize all responses (no names/emails)", "Include attention-check questions"],
+          "donts": ["Don't change your hypothesis after seeing the p-value (p-hacking)", "Don't survey only your close friends"]
+        },
+        {
+          "id": "prototype",
+          "step": 4,
+          "title": "Instrument & Dataset Prep",
+          "subtitle": "Build the form or clean open datasets",
+          "checklist": [
+            "Launch survey or download open data (Kaggle, World Bank, NASA POWER)",
+            "Write a reproducible cleaning script (handle missing values & outliers)",
+            "Document every exclusion rule transparently"
+          ],
+          "paperExample": "Cleaning 10 years of Bangladesh Meteorological Department rainfall data in Python.",
+          "dos": ["Save raw data untouched as read-only", "Use free tools like Jamovi or Python Colab"],
+          "donts": ["Don't manually delete outliers in Excel without logging why", "Don't fabricate missing rows"]
+        },
+        {
+          "id": "testing",
+          "step": 5,
+          "title": "Statistical Analysis",
+          "subtitle": "Run tests, check assumptions, plot clearly",
+          "checklist": [
+            "Report descriptive stats (mean, median, SD, IQR) before inferential tests",
+            "Check normality before choosing parametric vs. non-parametric tests",
+            "Report effect size alongside p-values (p < 0.05 isn't enough)"
+          ],
+          "paperExample": "Reporting r = -0.42, p = 0.001, 95% CI [-0.54, -0.28] with a scatter plot and regression band.",
+          "dos": ["Show confidence intervals and sample size n on every chart", "Discuss null/negative results honestly"],
+          "donts": ["Don't use pie charts for continuous data", "Don't cherry-pick only significant subgroups"]
+        },
+        {
+          "id": "paper",
+          "step": 6,
+          "title": "Findings & Paper",
+          "subtitle": "IMRaD structure & journal submission",
+          "checklist": [
+            "Write Abstract, Introduction, Methods, Results, Discussion (IMRaD)",
+            "Include a dedicated Limitations & Ethics section",
+            "Target student/preprint venues (JEI, Curieux, SSRN, arXiv, or IEEE/Springer conferences)"
+          ],
+          "paperExample": "12-page manuscript with 4 publication-grade matplotlib figures and open GitHub code.",
+          "dos": ["Match your claims strictly to your data", "Have a mentor review statistical interpretations"],
+          "donts": ["Don't let ChatGPT write paragraphs—reviewers spot AI prose instantly", "Don't submit to predatory pay-to-publish journals"]
+        }
+      ],
+      "timelines": {
+        "4w": [
+          { "phase": "Week 1", "title": "Question & Literature", "deliverable": "10-paper matrix + clear hypothesis" },
+          { "phase": "Week 2", "title": "Instrument & Pilot", "deliverable": "Validated survey or cleaned open dataset" },
+          { "phase": "Week 3", "title": "Data & Stats", "deliverable": "Descriptive + inferential tests + 3 charts" },
+          { "phase": "Week 4", "title": "Draft & Polish", "deliverable": "Complete IMRaD paper ready for review" }
+        ],
+        "8w": [
+          { "phase": "Weeks 1–2", "title": "Topic & Lit Review", "deliverable": "15-paper synthesis & gap statement" },
+          { "phase": "Weeks 3–4", "title": "Design & Data Collection", "deliverable": "IRB-style ethics check + 120+ responses" },
+          { "phase": "Weeks 5–6", "title": "Statistical Modeling", "deliverable": "Regression/ANOVA + sensitivity checks" },
+          { "phase": "Weeks 7–8", "title": "Writing & Submission", "deliverable": "Peer-reviewed draft + journal formatting" }
+        ],
+        "12w": [
+          { "phase": "Weeks 1–3", "title": "Deep Literature & Gap", "deliverable": "25-paper annotated bibliography" },
+          { "phase": "Weeks 4–6", "title": "Multi-Site Sampling", "deliverable": "250+ stratified responses or multi-year dataset" },
+          { "phase": "Weeks 7–9", "title": "Advanced Analysis", "deliverable": "Multivariate models + reproducible GitHub repo" },
+          { "phase": "Weeks 10–12", "title": "Publication & Pitch", "deliverable": "Journal submission + conference slide deck" }
+        ]
+      },
+      "aiPrompts": [
+        { "label": "Variable & Test Selector", "prompt": "My research question is: [INSERT QUESTION]. My independent variable is [X] (type: categorical/continuous) and dependent variable is [Y] (type: categorical/continuous). Suggest 3 appropriate statistical tests, their assumptions, and how to check them in Python/Jamovi." },
+        { "label": "Survey Bias Audit", "prompt": "Review these 8 survey questions for leading language, double-barreled phrasing, or cultural bias for high-school students in South Asia: [PASTE QUESTIONS]." }
+      ],
+      "budgetNotes": {
+        "low": "৳2,000 ($20): Zero-cost open datasets (World Bank, NASA, Kaggle) + Google Forms + Python in Google Colab.",
+        "mid": "৳6,000 ($60): Printed field surveys, small participant incentives, or paid domain/hosting for interactive data dashboards.",
+        "high": "৳15,000 ($150): Multi-school printed survey logistics, Jamovi/SPSS cloud compute, and legitimate open-access conference registration."
+      }
+    },
+    {
+      "id": "qualitative",
+      "name": "Qualitative Research",
+      "shortName": "Qualitative",
+      "tagline": "Interviews, thematic coding, ethnography & lived-experience insights.",
+      "bestFor": "Sociology, education policy, urban studies, mental health narratives & cultural research.",
+      "sampleTools": ["Audio Recorder + Whisper", "Taguette (Free Coding)", "Notion / Obsidian", "Miro"],
+      "flowchart": [
+        {
+          "id": "idea",
+          "step": 1,
+          "title": "Research Focus",
+          "subtitle": "Ask 'How' or 'Why' about lived experiences",
+          "checklist": [
+            "Formulate an open-ended 'How do...' or 'What shapes...' question",
+            "Define your bounded context (community, school, neighborhood)",
+            "Check ethical sensitivity & consent requirements"
+          ],
+          "paperExample": "How do female STEM students in semi-urban Bangladesh navigate Olympiad preparation?",
+          "dos": ["Focus on depth over breadth (10–15 rich interviews > 100 shallow ones)", "Keep a reflexivity journal"],
+          "donts": ["Don't ask yes/no interview questions", "Don't generalize to an entire country from 8 interviews"]
+        },
+        {
+          "id": "literature",
+          "step": 2,
+          "title": "Theoretical Lens",
+          "subtitle": "Map existing frameworks & concepts",
+          "checklist": [
+            "Identify 1–2 guiding frameworks (e.g., Grounded Theory, Thematic Analysis)",
+            "Read 10–12 qualitative studies in your domain",
+            "Note how other researchers framed interview guides"
+          ],
+          "paperExample": "Using Braun & Clarke's 6-phase Reflexive Thematic Analysis framework.",
+          "dos": ["Explain why qualitative methods fit better than a survey here", "Cite foundational methodologists"],
+          "donts": ["Don't treat qualitative research as 'just telling stories'", "Don't skip methodology citations"]
+        },
+        {
+          "id": "methodology",
+          "step": 3,
+          "title": "Interview Guide & Ethics",
+          "subtitle": "Semi-structured protocol & informed consent",
+          "checklist": [
+            "Draft 6–8 open questions with gentle follow-up probes",
+            "Create a simple informed consent form (and parental consent if under 18)",
+            "Run 1–2 mock interviews to refine tone and timing"
+          ],
+          "paperExample": "Semi-structured 30-minute interviews with 14 participants recruited via purposive sampling.",
+          "dos": ["Assign pseudonyms immediately (e.g., P01, P02)", "Let participants skip any question"],
+          "donts": ["Don't record anyone without explicit permission", "Don't interrupt or lead the interviewee"]
+        },
+        {
+          "id": "prototype",
+          "step": 4,
+          "title": "Fieldwork & Transcription",
+          "subtitle": "Conduct interviews & transcribe verbatim",
+          "checklist": [
+            "Conduct interviews in a quiet, comfortable setting (in-person or Zoom)",
+            "Transcribe verbatim (including pauses or emphasis if relevant)",
+            "Write brief field memos right after each session"
+          ],
+          "paperExample": "14 bilingual (Bangla/English) interviews transcribed and translated with back-translation checks.",
+          "dos": ["Store audio encrypted/locally—never upload private audio to random websites", "Stop when you hit thematic saturation"],
+          "donts": ["Don't paraphrase quotes and present them as verbatim", "Don't lose track of context memos"]
+        },
+        {
+          "id": "testing",
+          "step": 5,
+          "title": "Thematic Coding",
+          "subtitle": "Code transcripts & build theme maps",
+          "checklist": [
+            "Do line-by-line open coding in Taguette or Notion",
+            "Group codes into 3–5 overarching themes with sub-themes",
+            "Perform member-checking or peer debriefing to verify accuracy"
+          ],
+          "paperExample": "42 initial codes distilled into 4 core themes supported by 18 verbatim participant quotes.",
+          "dos": ["Include disconfirming/outlier quotes—they add huge credibility", "Visualize your theme hierarchy"],
+          "donts": ["Don't cherry-pick only quotes that agree with your personal opinion", "Don't report percentages like '70% of 10 people' as if it's a large survey"]
+        },
+        {
+          "id": "paper",
+          "step": 6,
+          "title": "Narrative & Paper",
+          "subtitle": "Weave quotes with analytical commentary",
+          "checklist": [
+            "Present each theme with rich context + illustrative quotes",
+            "Connect findings back to your theoretical lens",
+            "Write a candid Positionality & Limitations section"
+          ],
+          "paperExample": "14-page qualitative study submitted to a high-school social science journal.",
+          "dos": ["Balance quote length with your own analytical voice", "Keep an audit trail of your codebook"],
+          "donts": ["Don't reveal identifying details in quotes", "Don't use AI to invent or 'smooth out' participant quotes"]
+        }
+      ],
+      "timelines": {
+        "4w": [
+          { "phase": "Week 1", "title": "Focus & Protocol", "deliverable": "Research question + consent form + interview guide" },
+          { "phase": "Week 2", "title": "Interviews", "deliverable": "6–8 recorded interviews + field memos" },
+          { "phase": "Week 3", "title": "Coding & Themes", "deliverable": "Verbatim transcripts + codebook + 3–4 themes" },
+          { "phase": "Week 4", "title": "Drafting", "deliverable": "Complete paper with quote matrix" }
+        ],
+        "8w": [
+          { "phase": "Weeks 1–2", "title": "Lit & Ethics", "deliverable": "Theoretical framework + piloted guide" },
+          { "phase": "Weeks 3–4", "title": "Fieldwork", "deliverable": "12–15 interviews across diverse participants" },
+          { "phase": "Weeks 5–6", "title": "Coding & Member Check", "deliverable": "Thematic map + peer debriefing" },
+          { "phase": "Weeks 7–8", "title": "Paper & Polish", "deliverable": "Submission-ready manuscript" }
+        ],
+        "12w": [
+          { "phase": "Weeks 1–3", "title": "Literature & Design", "deliverable": "20-paper synthesis + bilingual protocol" },
+          { "phase": "Weeks 4–7", "title": "Extended Fieldwork", "deliverable": "18–20 interviews + observational notes" },
+          { "phase": "Weeks 8–9", "title": "Rigorous Coding", "deliverable": "Inter-coder check + full theme diagram" },
+          { "phase": "Weeks 10–12", "title": "Manuscript & Venue", "deliverable": "Journal submission + visual summary" }
+        ]
+      },
+      "aiPrompts": [
+        { "label": "Interview Probe Generator", "prompt": "Here is my semi-structured interview question: '[QUESTION]'. Give me 4 non-leading follow-up probes that encourage concrete stories rather than yes/no answers." },
+        { "label": "Theme Structure Critique", "prompt": "I have these qualitative codes (no private data): [LIST CODES]. Suggest 3 ways to group them into coherent themes and point out where codes overlap." }
+      ],
+      "budgetNotes": {
+        "low": "৳2,000 ($20): Phone voice recorder, free Taguette software, and local/online interviews.",
+        "mid": "৳6,000 ($60): Travel to 2–3 local field sites, printed consent forms, and small thank-you tokens for participants.",
+        "high": "৳15,000 ($150): Multi-district field visits, archival access, and conference presentation registration."
+      }
+    },
+    {
+      "id": "experimental",
+      "name": "Experimental / Lab & Hardware",
+      "shortName": "Experimental",
+      "tagline": "Physical prototypes, sensor rigs, controlled trials & frugal engineering.",
+      "bestFor": "Robotics, environmental sensors, water filtration, Arduino/ESP32, 3D printing & materials.",
+      "sampleTools": ["Arduino / ESP32", "Ultrasonic / LiDAR Sensors", "3D Printer / PVC / Acrylic", "Digital Multimeter"],
+      "flowchart": [
+        {
+          "id": "idea",
+          "step": 1,
+          "title": "Problem & Design Goal",
+          "subtitle": "Define measurable engineering or lab targets",
+          "checklist": [
+            "Pick a real-world problem (e.g., water turbidity, flood level, obstacle detection)",
+            "Set quantitative success metrics (e.g., ±2 cm accuracy, >85% TDS reduction)",
+            "Verify safety—avoid hazardous chemicals or high voltages"
+          ],
+          "paperExample": "Can solar-powered distillation with Luffa-derived activated carbon reduce salinity by >90% under ৳3,500?",
+          "dos": ["Compare your prototype against a clear control or baseline", "Start with a cardboard/breadboard proof-of-concept"],
+          "donts": ["Don't build a gadget with no testable hypothesis", "Don't order expensive parts before sketching the circuit"]
+        },
+        {
+          "id": "literature",
+          "step": 2,
+          "title": "Prior Art & Benchmarks",
+          "subtitle": "See how commercial & academic systems work",
+          "checklist": [
+            "Review 8–12 engineering/applied science papers",
+            "Record benchmark specs (cost, power draw, error rate, flow rate)",
+            "Identify where commercial devices are too costly or fragile"
+          ],
+          "paperExample": "Benchmarking ৳1,800 ESP32 + TF-Luna LiDAR against ৳25,000 commercial distance rigs.",
+          "dos": ["Read component datasheets carefully", "Check local electronics markets (e.g., Patuatuli / TechShopBD)"],
+          "donts": ["Don't claim 'world's first' without thorough Google Scholar & patent checks", "Don't ignore power constraints"]
+        },
+        {
+          "id": "methodology",
+          "step": 3,
+          "title": "Experimental Protocol",
+          "subtitle": "Design controls, trials & calibration",
+          "checklist": [
+            "Define independent variables (e.g., distance, light angle, filter thickness)",
+            "Plan at least 5–10 repeated trials per condition for error bars",
+            "Include a calibration step against a known reference standard"
+          ],
+          "paperExample": "Testing LiDAR readings at 10 distances (0.5m to 5.0m) across 3 lighting conditions, 10 trials each.",
+          "dos": ["Keep environmental variables constant during trials", "Photograph your exact test rig"],
+          "donts": ["Don't run each test only once", "Don't change two variables at the same time"]
+        },
+        {
+          "id": "prototype",
+          "step": 4,
+          "title": "Low-Budget Prototype",
+          "subtitle": "Build, wire, code & iterate",
+          "checklist": [
+            "Source modular components locally or repurpose scrap materials",
+            "Build Version 1 cleanly on breadboard/perfboard with strain relief",
+            "Log your Bill of Materials (BOM) with exact prices in BDT/USD"
+          ],
+          "paperExample": "Total BOM: ৳3,200 including ESP32, waterproof ultrasonic sensor, solar panel, and PVC housing.",
+          "dos": ["Document every failure and V1→V2 fix—judges love iteration logs", "Use free CAD (Onshape/Fusion) before 3D printing"],
+          "donts": ["Don't wait until week 7 to test if sensors actually talk to your MCU", "Don't hide wiring messes in final photos"]
+        },
+        {
+          "id": "testing",
+          "step": 5,
+          "title": "Testing & Error Analysis",
+          "subtitle": "Collect raw logs & compute error margins",
+          "checklist": [
+            "Log raw sensor CSVs via serial monitor or SD card",
+            "Calculate mean, standard deviation, RMSE, or percent error",
+            "Identify failure modes (e.g., reflective surfaces, heat drift)"
+          ],
+          "paperExample": "Achieved 1.4% mean absolute error up to 4m, with degradation noted in heavy rain simulation.",
+          "dos": ["Plot error bars on every graph", "Compare cost-per-performance vs. commercial benchmarks"],
+          "donts": ["Don't delete noisy trials unless a sensor physically disconnected (and log it)", "Don't round numbers to look 'cleaner'"]
+        },
+        {
+          "id": "paper",
+          "step": 6,
+          "title": "Paper & Demo",
+          "subtitle": "System architecture, BOM & reproducible repo",
+          "checklist": [
+            "Include block diagram, circuit schematic, and BOM table",
+            "Publish firmware/CAD files on GitHub with a clear README",
+            "Record a 60-second unedited demo video for competitions/apps"
+          ],
+          "paperExample": "IEEE-style hardware paper + BOM + open-source Arduino firmware.",
+          "dos": ["Highlight real-world deployment constraints", "Credit any lab or mentor workshop access"],
+          "donts": ["Don't submit renders as if they were real hardware photos", "Don't skip safety/environmental disposal notes"]
+        }
+      ],
+      "timelines": {
+        "4w": [
+          { "phase": "Week 1", "title": "Design & BOM", "deliverable": "Schematic + component order + baseline metric" },
+          { "phase": "Week 2", "title": "V1 Build", "deliverable": "Working breadboard prototype + basic firmware" },
+          { "phase": "Week 3", "title": "Controlled Trials", "deliverable": "5+ trials per condition + CSV logs" },
+          { "phase": "Week 4", "title": "Analysis & Paper", "deliverable": "Error analysis + BOM + IEEE-style draft" }
+        ],
+        "8w": [
+          { "phase": "Weeks 1–2", "title": "Prior Art & CAD", "deliverable": "Literature benchmark + circuit & enclosure design" },
+          { "phase": "Weeks 3–4", "title": "Build & Calibrate", "deliverable": "V1→V2 prototype calibrated against standard" },
+          { "phase": "Weeks 5–6", "title": "Stress Testing", "deliverable": "Multi-condition trials + statistical error bars" },
+          { "phase": "Weeks 7–8", "title": "Paper & Video", "deliverable": "Manuscript + GitHub repo + 60s demo" }
+        ],
+        "12w": [
+          { "phase": "Weeks 1–3", "title": "Research & Simulation", "deliverable": "Lit review + Tinkercad/FEA simulation" },
+          { "phase": "Weeks 4–6", "title": "Hardware Iteration", "deliverable": "3D-printed/PCB-mounted field-ready unit" },
+          { "phase": "Weeks 7–9", "title": "Field Validation", "deliverable": "Real-world deployment + control comparison" },
+          { "phase": "Weeks 10–12", "title": "Publication & Pitch", "deliverable": "Paper submission + Olympiad/SJWP deck" }
+        ]
+      },
+      "aiPrompts": [
+        { "label": "Arduino/ESP32 Debugger", "prompt": "My ESP32 reads noisy values from [SENSOR MODEL] over I2C/UART. Here is my wiring and code: [PASTE]. Suggest a non-blocking median filter and common hardware pull-up/power causes." },
+        { "label": "Experiment Control Check", "prompt": "I am testing [PROTOTYPE] to measure [METRIC]. Suggest 3 confounding variables I might have missed and how to design a control trial." }
+      ],
+      "budgetNotes": {
+        "low": "৳2,000–৳3,500 ($20–$35): Arduino Nano/ESP32, breadboard, 1–2 core sensors, and recycled PVC/cardboard enclosure.",
+        "mid": "৳5,000–৳8,000 ($50–$80): Custom 3D-printed parts, solar panel + LiPo battery, LiDAR/waterproof probes, and multimeter.",
+        "high": "৳12,000–৳15,000 ($120–$150): Custom PCB fabrication, multi-sensor array, reference calibration fluid/meter, and field enclosure."
+      }
+    },
+    {
+      "id": "mixed",
+      "name": "Mixed-Methods Research",
+      "shortName": "Mixed-Methods",
+      "tagline": "Combine hard numbers with human stories for airtight conclusions.",
+      "bestFor": "EdTech adoption, urban flood resilience, public health interventions & policy evaluation.",
+      "sampleTools": ["Google Forms + Taguette", "Python / Jamovi", "GIS / QGIS", "Voice Recorder"],
+      "flowchart": [
+        {
+          "id": "idea",
+          "step": 1,
+          "title": "Dual-Angle Question",
+          "subtitle": "Pair 'How much?' with 'Why does it happen?'",
+          "checklist": [
+            "Define both a quantitative metric and a qualitative question",
+            "Choose design: Explanatory (Quant → Qual) or Convergent (Parallel)",
+            "Ensure both strands are feasible within your timeline"
+          ],
+          "paperExample": "How much flood damage did Ward 12 experience (Quant), and why did residents ignore early SMS alerts (Qual)?",
+          "dos": ["Explain clearly why one method alone isn't enough", "Keep scope tight—2 small strands beat 2 messy ones"],
+          "donts": ["Don't tack on 3 interviews as an afterthought", "Don't let the two strands answer completely unrelated questions"]
+        },
+        {
+          "id": "literature",
+          "step": 2,
+          "title": "Integrated Lit Review",
+          "subtitle": "Bridge quantitative & qualitative evidence",
+          "checklist": [
+            "Review 6–8 quantitative papers and 6–8 qualitative papers",
+            "Identify where statistics and lived experience disagree",
+            "Cite a mixed-methods guide (e.g., Creswell)"
+          ],
+          "paperExample": "Noting national flood stats show warning coverage at 80%, while local studies reveal trust gaps.",
+          "dos": ["Draw a simple procedural diagram of your two strands", "Look for policy-relevant contradictions"],
+          "donts": ["Don't ignore qualitative literature in a tech/policy topic", "Don't skip defining your integration point"]
+        },
+        {
+          "id": "methodology",
+          "step": 3,
+          "title": "Sequential or Parallel Design",
+          "subtitle": "Plan how both datasets will merge",
+          "checklist": [
+            "Finalize survey/sensor protocol AND interview guide",
+            "Decide if interview participants are a subset of survey respondents",
+            "Prepare consent forms covering both phases"
+          ],
+          "paperExample": "Survey n=120 households first, then interview n=12 outlier households.",
+          "dos": ["Use Quant outliers to pick the most informative Qual interviewees", "Keep timelines realistic"],
+          "donts": ["Don't collect 200 surveys AND 30 interviews alone in 4 weeks", "Don't forget ethical anonymization across both"]
+        },
+        {
+          "id": "prototype",
+          "step": 4,
+          "title": "Dual Data Collection",
+          "subtitle": "Execute surveys/measurements & interviews",
+          "checklist": [
+            "Collect quantitative data cleanly first (or in parallel)",
+            "Transcribe interviews verbatim and log field observations",
+            "Maintain a unified participant ID key (kept private)"
+          ],
+          "paperExample": "120 household surveys + 12 semi-structured interviews + 3 rainfall gauge logs.",
+          "dos": ["Pilot both instruments before full rollout", "Track response rates"],
+          "donts": ["Don't mix up participant IDs", "Don't rush interviews just to hit a quota"]
+        },
+        {
+          "id": "testing",
+          "step": 5,
+          "title": "Triangulation & Joint Display",
+          "subtitle": "Merge numbers and quotes side-by-side",
+          "checklist": [
+            "Analyze Quant stats and Qual themes separately first",
+            "Build a 'Joint Display' table showing where findings converge or diverge",
+            "Explain any contradictions honestly"
+          ],
+          "paperExample": "Joint display table pairing '68% ignored alerts' with quotes explaining 'SMS arrived in English only'.",
+          "dos": ["A Joint Display table is the gold standard of mixed-methods", "Highlight actionable insights from divergence"],
+          "donts": ["Don't just put Quant in section 4.1 and Qual in 4.2 without connecting them", "Don't force agreement"]
+        },
+        {
+          "id": "paper",
+          "step": 6,
+          "title": "Integrated Paper",
+          "subtitle": "Tell a unified, high-impact story",
+          "checklist": [
+            "Present integrated Discussion tying stats + human voices",
+            "Include procedural flowchart figure in Methods",
+            "Target interdisciplinary journals or policy competitions"
+          ],
+          "paperExample": "15-page paper with a Joint Display, statistical charts, and policy recommendations.",
+          "dos": ["Show how qualitative context makes quantitative policy smarter", "Keep appendices tidy"],
+          "donts": ["Don't double the word count unnecessarily", "Don't hide limitations of either strand"]
+        }
+      ],
+      "timelines": {
+        "4w": [
+          { "phase": "Week 1", "title": "Design & Protocols", "deliverable": "Creswell diagram + survey + interview guide" },
+          { "phase": "Week 2", "title": "Quant Collection", "deliverable": "60+ survey responses + quick stats" },
+          { "phase": "Week 3", "title": "Qual Follow-up", "deliverable": "6–8 targeted interviews + coding" },
+          { "phase": "Week 4", "title": "Joint Display & Draft", "deliverable": "Merged table + complete paper" }
+        ],
+        "8w": [
+          { "phase": "Weeks 1–2", "title": "Lit & Ethics", "deliverable": "15-paper synthesis + dual protocols" },
+          { "phase": "Weeks 3–4", "title": "Quant Phase", "deliverable": "120+ responses + preliminary analysis" },
+          { "phase": "Weeks 5–6", "title": "Qual Phase & Merge", "deliverable": "10–12 interviews + Joint Display" },
+          { "phase": "Weeks 7–8", "title": "Integrated Paper", "deliverable": "Submission-ready manuscript" }
+        ],
+        "12w": [
+          { "phase": "Weeks 1–3", "title": "Framework & Pilot", "deliverable": "20-paper review + piloted instruments" },
+          { "phase": "Weeks 4–6", "title": "Quant Strand", "deliverable": "200+ responses + regression models" },
+          { "phase": "Weeks 7–9", "title": "Qual Strand & Triangulation", "deliverable": "15 interviews + Joint Display matrix" },
+          { "phase": "Weeks 10–12", "title": "Publication", "deliverable": "Journal submission + policy brief" }
+        ]
+      },
+      "aiPrompts": [
+        { "label": "Joint Display Designer", "prompt": "My quantitative finding is: [STATISTIC]. My qualitative theme is: [THEME]. Help me structure a Joint Display table comparing convergence, divergence, and policy implications." },
+        { "label": "Explanatory Interview Prompts", "prompt": "My survey showed that [UNEXPECTED RESULT]. Write 4 open-ended interview questions to uncover why respondents answered this way." }
+      ],
+      "budgetNotes": {
+        "low": "৳2,500 ($25): Online surveys + local interviews + free Jamovi & Taguette.",
+        "mid": "৳7,000 ($70): Field transit, printed bilingual forms, and small participant refreshments.",
+        "high": "৳15,000 ($150): Multi-neighborhood data collection, GIS mapping tools, and conference submission."
+      }
+    },
+    {
+      "id": "computational",
+      "name": "Computational / Simulation",
+      "shortName": "Computational",
+      "tagline": "Machine learning, physics simulations, bioinformatics & algorithmic modeling.",
+      "bestFor": "AI/ML, climate modeling, particle/astrophysics sims, fluid dynamics & bioinformatics.",
+      "sampleTools": ["Python / Google Colab", "PyTorch / Scikit-learn", "QGIS / GEE", "OpenFOAM / NetLogo"],
+      "flowchart": [
+        {
+          "id": "idea",
+          "step": 1,
+          "title": "Model Question & Baseline",
+          "subtitle": "Define a clear computational hypothesis",
+          "checklist": [
+            "Avoid 'I will train an AI on X'—ask 'Does feature/architecture A outperform baseline B on problem X?'",
+            "Verify open dataset availability (UCI, Kaggle, NASA, NCBI, CERN Open Data)",
+            "Check compute needs—stick to free Colab T4 GPU or CPU"
+          ],
+          "paperExample": "Can lightweight U-Net segmentation detect urban floodwater in Sentinel-1 SAR imagery faster than threshold baselines?",
+          "dos": ["Always compare against a simple baseline (Logistic Regression, Otsu threshold)", "Focus on interpretability"],
+          "donts": ["Don't train a giant neural net when linear regression works better", "Don't use private/scraped data without license"]
+        },
+        {
+          "id": "literature",
+          "step": 2,
+          "title": "Benchmark & SOTA Scan",
+          "subtitle": "Find standard datasets & evaluation metrics",
+          "checklist": [
+            "Read 10–15 papers on arXiv, IEEE, or Nature Scientific Reports",
+            "List exact metrics used (F1, AUROC, RMSE, MAE, IoU)",
+            "Check open GitHub repos for reproducible baselines"
+          ],
+          "paperExample": "Reviewing 12 flood-mapping papers to adopt IoU and F1-score on Sen1Floods11 dataset.",
+          "dos": ["Use standard benchmark splits so your results are comparable", "Track papers in a comparison table"],
+          "donts": ["Don't invent your own accuracy metric to look better", "Don't copy GitHub code without understanding & citing it"]
+        },
+        {
+          "id": "methodology",
+          "step": 3,
+          "title": "Pipeline & Leakage Guard",
+          "subtitle": "Design train/val/test splits & ablations",
+          "checklist": [
+            "Lock your test set BEFORE any tuning or feature selection",
+            "Plan ablation studies (what happens if you remove component X?)",
+            "Set fixed random seeds for reproducibility"
+          ],
+          "paperExample": "5-fold spatial cross-validation preventing adjacent map tiles from leaking between train and test.",
+          "dos": ["Check for data leakage—it's the #1 reason student ML papers get rejected", "Log hyperparameters"],
+          "donts": ["Don't normalize on the full dataset before splitting", "Don't tune hyperparameters on the test set"]
+        },
+        {
+          "id": "prototype",
+          "step": 4,
+          "title": "Code & Simulation Build",
+          "subtitle": "Clean modular notebooks & baseline run",
+          "checklist": [
+            "Build a working end-to-end baseline in Colab within 48 hours",
+            "Version your code cleanly on GitHub",
+            "Verify runtime and memory constraints"
+          ],
+          "paperExample": "Modular PyTorch pipeline running in 18 minutes on free Colab T4 GPU.",
+          "dos": ["Write unit tests for data loaders", "Save model checkpoints and training curves"],
+          "donts": ["Don't write a 1,000-line spaghetti notebook", "Don't hardcode local file paths"]
+        },
+        {
+          "id": "testing",
+          "step": 5,
+          "title": "Ablations & Error Analysis",
+          "subtitle": "Test robustness, edge cases & explainability",
+          "checklist": [
+            "Run ablation table comparing Baseline vs. +Feature A vs. Full Model",
+            "Inspect worst failure cases (confusion matrix, residual plots)",
+            "Run explainability (SHAP, Grad-CAM, or sensitivity analysis)"
+          ],
+          "paperExample": "SHAP analysis revealing elevation and backscatter variance drive 74% of flood predictions.",
+          "dos": ["Show failure examples visually—it proves scientific maturity", "Report mean ± std across 3–5 seeds"],
+          "donts": ["Don't report 99.8% accuracy on an imbalanced dataset", "Don't hide training/validation loss divergence"]
+        },
+        {
+          "id": "paper",
+          "step": 6,
+          "title": "Paper & Reproducible Repo",
+          "subtitle": "Architecture diagram, tables & open code",
+          "checklist": [
+            "Draw a crisp pipeline diagram",
+            "Format results in clean LaTeX/IEEE tables with bold best scores",
+            "Publish clean GitHub repo with requirements.txt & README"
+          ],
+          "paperExample": "8-page IEEE-format preprint + reproducible Google Colab badge on GitHub.",
+          "dos": ["Include compute cost & inference speed", "State dataset limitations clearly"],
+          "donts": ["Don't claim 'clinical' or 'production' readiness without real-world validation", "Don't leave broken links in your repo"]
+        }
+      ],
+      "timelines": {
+        "4w": [
+          { "phase": "Week 1", "title": "Dataset & Baseline", "deliverable": "Clean splits + working simple baseline" },
+          { "phase": "Week 2", "title": "Model / Sim Build", "deliverable": "Primary model + training curves" },
+          { "phase": "Week 3", "title": "Ablations & XAI", "deliverable": "Ablation table + SHAP/error plots" },
+          { "phase": "Week 4", "title": "Paper & GitHub", "deliverable": "Draft + reproducible repo" }
+        ],
+        "8w": [
+          { "phase": "Weeks 1–2", "title": "SOTA & Data Prep", "deliverable": "15-paper table + leak-free dataset" },
+          { "phase": "Weeks 3–4", "title": "Baselines & Core Model", "deliverable": "3 baselines + proposed architecture" },
+          { "phase": "Weeks 5–6", "title": "Ablations & Robustness", "deliverable": "Multi-seed runs + failure analysis" },
+          { "phase": "Weeks 7–8", "title": "LaTeX Paper", "deliverable": "Preprint + clean GitHub release" }
+        ],
+        "12w": [
+          { "phase": "Weeks 1–3", "title": "Deep Literature & Setup", "deliverable": "20-paper benchmark + custom simulation env" },
+          { "phase": "Weeks 4–6", "title": "Iterative Modeling", "deliverable": "Hyperparameter sweeps + architecture refinement" },
+          { "phase": "Weeks 7–9", "title": "Cross-Domain Validation", "deliverable": "External dataset test + explainability" },
+          { "phase": "Weeks 10–12", "title": "Submission & Demo", "deliverable": "Workshop/journal paper + live web demo" }
+        ]
+      },
+      "aiPrompts": [
+        { "label": "Data Leakage Audit", "prompt": "Here is my preprocessing and train/test split code: [PASTE]. Check strictly for any target leakage, scaling before splitting, or temporal/spatial overlap." },
+        { "label": "Ablation Experiment Plan", "prompt": "My computational model uses [COMPONENTS A, B, C] to predict [TARGET]. Design a minimal 4-row ablation table to prove each component actually helps." }
+      ],
+      "budgetNotes": {
+        "low": "৳0–৳2,000 ($0–$20): 100% free Google Colab, Kaggle Notebooks (30h GPU/week), GitHub, and NASA/CERN open data.",
+        "mid": "৳4,000 ($40): Google Colab Pro for 1–2 months of faster A100/V100 training runs.",
+        "high": "৳12,000 ($120): Cloud GPU credits (RunPod/Lambda) for large hyperparameter sweeps + domain/hosting for live demo."
+      }
+    },
+    {
+      "id": "literature",
+      "name": "Literature Review / Meta-Analysis",
+      "shortName": "Literature / Meta",
+      "tagline": "Systematic PRISMA synthesis, meta-analysis & zero-lab high-impact papers.",
+      "bestFor": "Medicine/public health reviews, climate policy synthesis, psychology & interdisciplinary gaps.",
+      "sampleTools": ["Zotero (Free)", "Rayyan / Covidence", "Google Scholar / PubMed", "PRISMA Flow Diagram"],
+      "flowchart": [
+        {
+          "id": "idea",
+          "step": 1,
+          "title": "Focused PICO Question",
+          "subtitle": "Narrow scope so you don't drown in 5,000 papers",
+          "checklist": [
+            "Frame using PICO (Population, Intervention, Comparison, Outcome)",
+            "Check PROSPERO / Scholar to ensure an identical review wasn't published last year",
+            "Target 15–40 final included studies (manageable for 1 student)"
+          ],
+          "paperExample": "Efficacy of low-cost biochar vs. activated carbon for arsenic removal in South Asian groundwater: A PRISMA review.",
+          "dos": ["Make your scope specific enough to finish thoroughly", "Distinguish a Systematic Review from a narrative essay"],
+          "donts": ["Don't pick 'AI in Healthcare'—too broad", "Don't cherry-pick only papers you like"]
+        },
+        {
+          "id": "literature",
+          "step": 2,
+          "title": "Search String & Databases",
+          "subtitle": "Reproducible Boolean queries across 2–3 databases",
+          "checklist": [
+            "Build exact Boolean search strings (AND / OR / quotes)",
+            "Search at least 2–3 databases (PubMed, Semantic Scholar, Scopus/ERIC/IEEE)",
+            "Record exact search date and hit count per database"
+          ],
+          "paperExample": "(\"biochar\" OR \"activated carbon\") AND (\"arsenic\") AND (\"groundwater\" OR \"drinking water\") across PubMed & ScienceDirect.",
+          "dos": ["Export all results as .ris or .bib into Zotero", "Remove duplicates systematically"],
+          "donts": ["Don't rely only on Google web search", "Don't forget to record exact hit counts"]
+        },
+        {
+          "id": "methodology",
+          "step": 3,
+          "title": "Inclusion & Exclusion Criteria",
+          "subtitle": "Transparent screening rules (PRISMA 2020)",
+          "checklist": [
+            "Define clear rules (year range, language, study type, minimum sample size)",
+            "Screen Title & Abstract first, then Full Text",
+            "Log exact reasons for excluding full-text papers"
+          ],
+          "paperExample": "Screened 340 records → 58 full texts assessed → 22 studies met inclusion criteria.",
+          "dos": ["Use Rayyan (free) for fast, auditable screening", "Follow the official PRISMA 2020 checklist"],
+          "donts": ["Don't change inclusion rules mid-way to drop inconvenient studies", "Don't include non-peer-reviewed blog posts as primary studies"]
+        },
+        {
+          "id": "prototype",
+          "step": 4,
+          "title": "Data Extraction Matrix",
+          "subtitle": "Structured spreadsheet of all included studies",
+          "checklist": [
+            "Extract Author, Year, Country, Sample/Conditions, Method, Key Metric, Limitations",
+            "Assess study quality / risk of bias using a standard rubric",
+            "Verify every single number directly against the source PDF"
+          ],
+          "paperExample": "22-row extraction sheet comparing adsorption capacity (mg/g), pH range, and cost per liter.",
+          "dos": ["Double-check units across papers (mg/L vs ppm)", "Keep PDFs organized by Study ID in Zotero"],
+          "donts": ["Never ask an AI to extract numbers without manually verifying the PDF table", "Don't skip quality assessment"]
+        },
+        {
+          "id": "testing",
+          "step": 5,
+          "title": "Synthesis & Forest Plots",
+          "subtitle": "Compare effect sizes, trends & contradictions",
+          "checklist": [
+            "Synthesize quantitatively (weighted averages/forest plot in R or Jamovi) OR thematically",
+            "Group findings by mechanism, region, or outcome",
+            "Highlight where studies disagree and why"
+          ],
+          "paperExample": "Grouped bar chart & synthesis showing biochar outperforms raw biomass by 3.2x at pH 6–7.",
+          "dos": ["Include the PRISMA 2020 flow diagram as Figure 1", "Create visual summary tables—readers love them"],
+          "donts": ["Don't write 'Paper A found X. Paper B found Y.'—synthesize patterns!", "Don't pool incompatible metrics in a meta-analysis"]
+        },
+        {
+          "id": "paper",
+          "step": 6,
+          "title": "PRISMA Manuscript",
+          "subtitle": "Publishable synthesis & future research agenda",
+          "checklist": [
+            "Follow PRISMA 2020 reporting sections",
+            "Conclude with 3–5 concrete directions for future lab/field researchers",
+            "Verify 100% of citations in Zotero"
+          ],
+          "paperExample": "16-page PRISMA systematic review with 45 verified references and 3 comparative figures.",
+          "dos": ["Target student & specialized review journals (JEI, Curieux, Cureus)", "Share your extraction sheet as supplementary data"],
+          "donts": ["Don't pad references with unread papers", "Don't present a literature review as original lab data"]
+        }
+      ],
+      "timelines": {
+        "4w": [
+          { "phase": "Week 1", "title": "PICO & Search", "deliverable": "Boolean strings + Zotero library + PRISMA numbers" },
+          { "phase": "Week 2", "title": "Screening", "deliverable": "Title/abstract & full-text screening → final 15–20 papers" },
+          { "phase": "Week 3", "title": "Extraction & Charts", "deliverable": "Completed extraction sheet + PRISMA diagram" },
+          { "phase": "Week 4", "title": "Synthesis Draft", "deliverable": "Complete systematic review manuscript" }
+        ],
+        "8w": [
+          { "phase": "Weeks 1–2", "title": "Protocol & Search", "deliverable": "PRISMA protocol + multi-database export" },
+          { "phase": "Weeks 3–4", "title": "Screening & Quality", "deliverable": "Final 25–30 studies + risk-of-bias scores" },
+          { "phase": "Weeks 5–6", "title": "Synthesis / Meta", "deliverable": "Forest plots / thematic synthesis tables" },
+          { "phase": "Weeks 7–8", "title": "Paper & Polish", "deliverable": "Submission-ready manuscript + supplement" }
+        ],
+        "12w": [
+          { "phase": "Weeks 1–3", "title": "Scoping & Protocol", "deliverable": "Scoping scan + registered protocol" },
+          { "phase": "Weeks 4–6", "title": "Full Screening", "deliverable": "35+ studies screened + verified extraction" },
+          { "phase": "Weeks 7–9", "title": "Statistical Meta-Analysis", "deliverable": "Heterogeneity I² + forest/funnel plots" },
+          { "phase": "Weeks 10–12", "title": "Journal Submission", "deliverable": "Peer-review-ready paper + cover letter" }
+        ]
+      },
+      "aiPrompts": [
+        { "label": "Boolean Search Builder", "prompt": "My PICO question is: [PICO]. Generate 3 Boolean search strings using synonyms and MeSH-style keywords suitable for PubMed and Semantic Scholar." },
+        { "label": "Synthesis Gap Finder", "prompt": "Based on this anonymized summary table of 10 studies I extracted: [PASTE TABLE]. Identify 3 methodological contradictions or under-studied populations." }
+      ],
+      "budgetNotes": {
+        "low": "৳0–৳2,000 ($0–$20): 100% free Zotero, Rayyan, PubMed, Semantic Scholar, and Google Scholar.",
+        "mid": "৳4,000 ($40): Interlibrary/article access or statistical plotting tools if needed.",
+        "high": "৳10,000 ($100): Conference registration or legitimate society-backed open-access student venue fees."
+      }
+    }
+  ],
+  "publications": [
+    {
+      "id": "cambridge-solar",
+      "title": "Solar Powered Distillation & Activated Carbon Filtration for Saline & Contaminated Water",
+      "venue": "Cambridge / Stockholm Junior Water Prize",
+      "year": "2024",
+      "badge": "SJWP Finalist & Seed Fund",
+      "methodology": "Experimental / Lab & Hardware",
+      "summary": "Engineered a low-cost solar still paired with locally sourced activated carbon filtration to produce potable water in coastal & flood-prone regions.",
+      "impact": "Validated high TDS & turbidity reduction on a student budget; won Stockholm Junior Water Prize Seed Fund."
+    },
+    {
+      "id": "cern-bl4s",
+      "title": "Dark Matter & High-Energy Neutrino Beam Detector Concepts",
+      "venue": "CERN Beamline4School (BL4S)",
+      "year": "2024",
+      "badge": "CERN International Proposal",
+      "methodology": "Computational / Simulation",
+      "summary": "Designed a high-energy beamline experiment proposal investigating dark matter signatures and neutrino interactions with international collaborators.",
+      "impact": "Demonstrated rigorous particle physics experimental design and simulation methodology at high-school level."
+    },
+    {
+      "id": "teiee-luffa",
+      "title": "Luffa Cylindrica as a Sustainable Bio-Sorbent & Agricultural Material",
+      "venue": "TEIEE Journal Publication",
+      "year": "2024",
+      "badge": "Peer-Reviewed Publication",
+      "methodology": "Experimental / Lab & Hardware",
+      "summary": "Investigated the structural and absorbent properties of natural Luffa Cylindrica fibers for sustainable agricultural and environmental applications.",
+      "impact": "Published experimental findings proving local botanical materials can replace synthetic polymers."
+    }
+  ],
+  "studentProjects": [
+    {
+      "id": "urban-flood",
+      "title": "Urban Flood Management Prototype",
+      "category": "Environmental Engineering",
+      "outcomeBadge": "Sample Case · Editable in /admin",
+      "isSampleCase": true,
+      "budget": "৳4,500 ($42)",
+      "duration": "8 Weeks",
+      "summary": "Low-cost ultrasonic water-level telemetry node with automated drainage gate trigger and SMS threshold alerts for dense urban alleys.",
+      "tools": ["ESP32", "Ultrasonic Sensor", "PVC Rig", "ThingSpeak"]
+    },
+    {
+      "id": "lidar-detector",
+      "title": "Low-Cost LiDAR Obstacle & Distance Detector",
+      "category": "Robotics & Sensors",
+      "outcomeBadge": "Sample Case · Editable in /admin",
+      "isSampleCase": true,
+      "budget": "৳5,200 ($48)",
+      "duration": "6 Weeks",
+      "summary": "Benchmarked a compact time-of-flight LiDAR module on a servo sweep mount to map indoor obstacles under varying ambient light.",
+      "tools": ["Arduino Nano", "TF-Luna LiDAR", "Python Plotter", "3D Mount"]
+    },
+    {
+      "id": "custom-3d-printer",
+      "title": "Custom 3D Printer & Rapid Prototyping Build",
+      "category": "Mechanical Engineering",
+      "outcomeBadge": "Sample Case · Editable in /admin",
+      "isSampleCase": true,
+      "budget": "৳14,500 ($135)",
+      "duration": "12 Weeks",
+      "summary": "Assembled and calibrated a Cartesian FDM frame using salvaged stepper motors and open-source Marlin firmware for student lab parts.",
+      "tools": ["Marlin Firmware", "RAMPS 1.4", "Aluminum Extrusion", "Onshape"]
+    },
+    {
+      "id": "eco-water",
+      "title": "Eco-Water & Environmental Impact Study",
+      "category": "Environmental Science",
+      "outcomeBadge": "Sample Case · Editable in /admin",
+      "isSampleCase": true,
+      "budget": "৳2,800 ($26)",
+      "duration": "8 Weeks",
+      "summary": "Comparative water-quality and bio-filtration study measuring pH, TDS, and turbidity across 15 local pond and tap samples.",
+      "tools": ["TDS/pH Probes", "Bio-Char Filter", "Jamovi", "PRISMA Lit"]
+    }
+  ],
+  "specialistNetwork": [
+    {
+      "id": "core-env",
+      "name": "Environment & Climate Science",
+      "type": "core",
+      "topics": ["Water Filtration", "Urban Floods", "Meteorology", "Bio-Sorbents"],
+      "description": "Directly mentored by Alman Sikder (DU Meteorology, SJWP Finalist)."
+    },
+    {
+      "id": "core-eng",
+      "name": "Robotics & Mechanical Engineering",
+      "type": "core",
+      "topics": ["Arduino / ESP32", "LiDAR & Sensors", "3D Printing & CAD", "Frugal Hardware"],
+      "description": "Directly mentored by Alman Sikder with hands-on prototyping & BOM optimization."
+    },
+    {
+      "id": "core-econ",
+      "name": "Economics & Policy Analysis",
+      "type": "core",
+      "topics": ["Development Econ", "Survey Design", "Cost-Benefit Models", "Impact Eval"],
+      "description": "Directly mentored by Alman Sikder for quantitative & mixed-methods rigor."
+    },
+    {
+      "id": "net-cs",
+      "name": "CS, AI & Computational Modeling",
+      "type": "network",
+      "topics": ["Machine Learning", "Computer Vision", "Data Pipelines", "Simulations"],
+      "description": "Vetted peer specialists from BUET/DU oversee domain code while Alman guides paper structure."
+    },
+    {
+      "id": "net-med",
+      "name": "Medical, Bio & Public Health",
+      "type": "network",
+      "topics": ["PRISMA Reviews", "Epidemiology", "Bioinformatics", "Health Equity"],
+      "description": "Paired with medical & life-science peer reviewers while Alman manages methodology & publication."
+    },
+    {
+      "id": "net-pure",
+      "name": "Pure Sciences & Social Sciences",
+      "type": "network",
+      "topics": ["Particle Physics", "Chemistry", "Sociology", "Education Policy"],
+      "description": "Specialist advisors ensure domain accuracy alongside Alman's publication & admission framing."
+    }
+  ]
+}
