@@ -32,7 +32,7 @@ export function HeroSection({
   )}`;
 
   return (
-    <section className="relative overflow-hidden editorial-grid border-b border-charcoal/10">
+    <section id="top" className="relative overflow-hidden editorial-grid border-b border-charcoal/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-16 lg:pt-20 lg:pb-24">
         <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Left Column */}

@@ -4,8 +4,10 @@ import React from "react";
 import {
   Award,
   BookMarked,
+  CheckCircle2,
   ExternalLink,
   FolderGit2,
+  HelpCircle,
   MessageCircle,
   Network,
   Users,
@@ -15,6 +17,7 @@ import type {
   SpecialistField,
   StudentProject,
 } from "@/types/content";
+import { ResearchVisual } from "./ResearchVisuals";
 
 interface PublicationsAndProjectsProps {
   publications: Publication[];
@@ -49,16 +52,16 @@ export function PublicationsAndProjects({
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-10">
-            <p className="text-xs font-mono uppercase tracking-widest text-sage font-semibold mb-2">
-              06 · Mentor Showcase &amp; Real Publications
-            </p>
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sage/10 border border-sage/20 text-sage text-xs font-mono uppercase tracking-widest font-semibold mb-2">
+              07 · Award-Winning Research Papers
+            </div>
             <h2 className="font-serif text-3xl sm:text-4xl font-bold text-charcoal tracking-tight">
-              Learn From Published, Competition-Tested Work
+              Published &amp; Competition-Tested Papers
             </h2>
             <p className="text-charcoal-light mt-2 text-base">
-              Real case studies from Alman Sikder&apos;s research portfolio—from
-              Cambridge &amp; Stockholm Junior Water Prize to CERN
-              Beamline4School.
+              Real high-school &amp; mentor-led papers from Cambridge, Stockholm
+              Junior Water Prize, CERN Beamline4School, and TEIEE—with visual
+              schematics, problem statements, and solutions.
             </p>
           </div>
 
@@ -69,6 +72,10 @@ export function PublicationsAndProjects({
                 className="bg-cream rounded-2xl p-6 border border-charcoal/15 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow"
               >
                 <div>
+                  <ResearchVisual
+                    type={pub.visualType}
+                    label="Paper & Schematic"
+                  />
                   <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                     <span className="text-xs font-mono px-2.5 py-1 rounded-full bg-gold-light text-charcoal font-semibold border border-gold/30">
                       {pub.badge}
@@ -84,9 +91,33 @@ export function PublicationsAndProjects({
                     <BookMarked className="w-3.5 h-3.5" />
                     {pub.venue}
                   </p>
-                  <p className="text-sm text-charcoal-light leading-relaxed mb-4">
-                    {pub.summary}
-                  </p>
+
+                  {pub.problem && pub.solution ? (
+                    <div className="space-y-2.5 mb-4">
+                      <div className="p-2.5 rounded-xl bg-cream-dark/70 border border-charcoal/10">
+                        <p className="text-[11px] font-mono uppercase tracking-wider text-red-800 font-semibold flex items-center gap-1 mb-0.5">
+                          <HelpCircle className="w-3 h-3" />
+                          Problem
+                        </p>
+                        <p className="text-xs text-charcoal-light leading-relaxed">
+                          {pub.problem}
+                        </p>
+                      </div>
+                      <div className="p-2.5 rounded-xl bg-sage-muted/60 border border-sage/20">
+                        <p className="text-[11px] font-mono uppercase tracking-wider text-sage font-semibold flex items-center gap-1 mb-0.5">
+                          <CheckCircle2 className="w-3 h-3" />
+                          Solution
+                        </p>
+                        <p className="text-xs text-charcoal leading-relaxed">
+                          {pub.solution}
+                        </p>
+                      </div>
+                    </div>
+                  ) : (
+                    <p className="text-sm text-charcoal-light leading-relaxed mb-4">
+                      {pub.summary}
+                    </p>
+                  )}
                 </div>
 
                 <div className="pt-4 border-t border-charcoal/10 space-y-2">
@@ -108,19 +139,15 @@ export function PublicationsAndProjects({
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
             <div className="max-w-3xl">
-              <p className="text-xs font-mono uppercase tracking-widest text-sage font-semibold mb-2">
-                07 · Student Projects &amp; Success Wall
-              </p>
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sage/10 border border-sage/20 text-sage text-xs font-mono uppercase tracking-widest font-semibold mb-2">
+                08 · High-School Prototypes &amp; Projects
+              </div>
               <h2 className="font-serif text-3xl sm:text-4xl font-bold text-charcoal tracking-tight">
-                What Students Build on a Student Budget
+                Award-Winning Student Projects, Prototypes &amp; Papers
               </h2>
               <p className="text-charcoal-light mt-2 text-base">
-                Representative low-cost prototypes and studies. Sample cases are
-                clearly labeled and can be updated live in{" "}
-                <span className="font-mono text-xs bg-cream-dark px-1.5 py-0.5 rounded">
-                  /admin
-                </span>
-                .
+                Visual blueprints, real-world problems, and engineered solutions
+                built by high-school students on student budgets.
               </p>
             </div>
           </div>
@@ -132,34 +159,57 @@ export function PublicationsAndProjects({
                 className="bg-cream-dark/45 border border-charcoal/15 rounded-2xl p-5 flex flex-col justify-between"
               >
                 <div>
-                  <div className="flex items-center justify-between gap-2 mb-3">
-                    <span className="text-[11px] font-mono uppercase tracking-wider text-sage font-semibold">
-                      {proj.category}
+                  <ResearchVisual
+                    type={proj.visualType}
+                    label={proj.category}
+                  />
+
+                  <div className="flex items-center justify-between gap-2 mb-2">
+                    <span
+                      className={`inline-block text-[11px] font-mono px-2.5 py-0.5 rounded-md font-semibold ${
+                        proj.isSampleCase
+                          ? "bg-gold-light text-charcoal border border-gold/40"
+                          : "bg-sage text-gold-light"
+                      }`}
+                    >
+                      {proj.outcomeBadge}
                     </span>
-                    <FolderGit2 className="w-4 h-4 text-charcoal-light" />
+                    <FolderGit2 className="w-4 h-4 text-charcoal-light shrink-0" />
                   </div>
 
-                  <span
-                    className={`inline-block text-[11px] font-mono px-2 py-0.5 rounded-md mb-3 ${
-                      proj.isSampleCase
-                        ? "bg-gold-light text-charcoal border border-gold/40"
-                        : "bg-sage text-cream"
-                    }`}
-                  >
-                    {proj.outcomeBadge}
-                  </span>
-
-                  <h3 className="font-serif text-lg font-bold text-charcoal leading-snug mb-2">
+                  <h3 className="font-serif text-lg font-bold text-charcoal leading-snug mb-3">
                     {proj.title}
                   </h3>
-                  <p className="text-xs sm:text-sm text-charcoal-light leading-relaxed mb-4">
-                    {proj.summary}
-                  </p>
+
+                  {proj.problem && proj.solution ? (
+                    <div className="space-y-2 mb-4">
+                      <div className="p-2.5 rounded-lg bg-cream border border-charcoal/10">
+                        <p className="text-[10px] font-mono uppercase tracking-wider text-red-800 font-semibold mb-0.5">
+                          Problem
+                        </p>
+                        <p className="text-xs text-charcoal-light leading-relaxed">
+                          {proj.problem}
+                        </p>
+                      </div>
+                      <div className="p-2.5 rounded-lg bg-sage-muted/70 border border-sage/20">
+                        <p className="text-[10px] font-mono uppercase tracking-wider text-sage font-semibold mb-0.5">
+                          Solution
+                        </p>
+                        <p className="text-xs text-charcoal leading-relaxed">
+                          {proj.solution}
+                        </p>
+                      </div>
+                    </div>
+                  ) : (
+                    <p className="text-xs sm:text-sm text-charcoal-light leading-relaxed mb-4">
+                      {proj.summary}
+                    </p>
+                  )}
                 </div>
 
                 <div className="space-y-3 pt-3 border-t border-charcoal/10">
                   <div className="flex items-center justify-between text-xs font-mono text-charcoal">
-                    <span>Budget: {proj.budget}</span>
+                    <span>Build: {proj.budget}</span>
                     <span>{proj.duration}</span>
                   </div>
                   <div className="flex flex-wrap gap-1.5">
@@ -188,7 +238,7 @@ export function PublicationsAndProjects({
           <div className="grid lg:grid-cols-12 gap-10 items-start">
             <div className="lg:col-span-5 space-y-5">
               <p className="text-xs font-mono uppercase tracking-widest text-gold font-semibold">
-                08 · Interdisciplinary Specialist Network
+                09 · Interdisciplinary Specialist Network
               </p>
               <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight">
                 Learn-by-Researching Across Every Field

@@ -40,6 +40,9 @@ export function Footer({
             <a href="#ai-guide" className="hover:text-gold transition-colors">
               AI Ethics
             </a>
+            <a href="#mentorship" className="hover:text-gold transition-colors">
+              Mentorship
+            </a>
             <a href="#budget" className="hover:text-gold transition-colors">
               Budget &amp; Timeline
             </a>

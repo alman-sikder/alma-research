@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { Menu, X, MessageCircle, ShieldCheck } from "lucide-react";
 import { AlmaLogo } from "./AlmaLogo";
+import { MobileSectionBar } from "./MobileSectionBar";
 
 interface NavbarProps {
   announcement: {
@@ -29,8 +30,9 @@ export function Navbar({
   const navLinks = [
     { href: "#methodology", label: "Research Map" },
     { href: "#ai-guide", label: "AI Ethics" },
+    { href: "#mentorship", label: "Mentorship" },
     { href: "#budget", label: "Budget & Timeline" },
-    { href: "#publications", label: "Publications" },
+    { href: "#publications", label: "Papers" },
     { href: "#projects", label: "Student Wall" },
     { href: "#network", label: "Specialists" },
   ];
@@ -144,6 +146,8 @@ export function Navbar({
           </div>
         )}
       </nav>
+
+      <MobileSectionBar />
     </header>
   );
 }

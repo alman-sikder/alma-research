@@ -48,6 +48,9 @@ export interface Publication {
   methodology: string;
   summary: string;
   impact: string;
+  problem?: string;
+  solution?: string;
+  visualType?: "solar-still" | "cern-detector" | "luffa-bio";
 }
 
 export interface StudentProject {
@@ -59,6 +62,9 @@ export interface StudentProject {
   budget: string;
   duration: string;
   summary: string;
+  problem?: string;
+  solution?: string;
+  visualType?: "flood-node" | "lidar-bot" | "printer-3d" | "water-kit";
   tools: string[];
 }
 

@@ -71,12 +71,12 @@ export function PaperQualityChecklist() {
   const score = Math.round((checked.length / qualityCriteria.length) * 100);
 
   return (
-    <section className="py-16 lg:py-24 bg-cream">
+    <section id="quality" className="py-16 lg:py-24 bg-cream">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mb-10">
-          <p className="text-xs font-mono uppercase tracking-widest text-sage font-semibold mb-2">
-            05 · Paper Quality &amp; Red Flags
-          </p>
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sage/10 border border-sage/20 text-sage text-xs font-mono uppercase tracking-widest font-semibold mb-2">
+            06 · Paper Quality &amp; Red Flags
+          </div>
           <h2 className="font-serif text-3xl sm:text-4xl font-bold text-charcoal tracking-tight">
             What Makes a Publishable Paper (vs. Instant Rejection)
           </h2>

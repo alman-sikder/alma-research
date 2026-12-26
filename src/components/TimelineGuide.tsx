@@ -23,9 +23,9 @@ export function TimelineGuide({ activeMethod }: TimelineGuideProps) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
           <div className="max-w-2xl">
-            <p className="text-xs font-mono uppercase tracking-widest text-sage font-semibold mb-2">
-              04 · Interactive Timeline Guide
-            </p>
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sage/10 border border-sage/20 text-sage text-xs font-mono uppercase tracking-widest font-semibold mb-2">
+              05 · Interactive Timeline Guide
+            </div>
             <h2 className="font-serif text-3xl sm:text-4xl font-bold text-charcoal tracking-tight">
               Your {activeMethod.shortName} Milestone Roadmap
             </h2>

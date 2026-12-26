@@ -55,9 +55,9 @@ export function BudgetPlanner({ activeMethod }: BudgetPlannerProps) {
     <section id="budget" className="py-16 lg:py-24 bg-cream">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mb-10">
-          <p className="text-xs font-mono uppercase tracking-widest text-sage font-semibold mb-2">
-            03 · Low-Budget Fund Management
-          </p>
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sage/10 border border-sage/20 text-sage text-xs font-mono uppercase tracking-widest font-semibold mb-2">
+            04 · Prototype &amp; Lab Materials Budget
+          </div>
           <h2 className="font-serif text-3xl sm:text-4xl font-bold text-charcoal tracking-tight">
             Real Research on a High-School Budget
           </h2>

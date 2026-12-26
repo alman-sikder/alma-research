@@ -6,6 +6,7 @@ import { Navbar } from "./Navbar";
 import { HeroSection } from "./HeroSection";
 import { MethodologyExplorer } from "./MethodologyExplorer";
 import { SmartAiGuide } from "./SmartAiGuide";
+import { MentorshipPricing } from "./MentorshipPricing";
 import { BudgetPlanner } from "./BudgetPlanner";
 import { TimelineGuide } from "./TimelineGuide";
 import { PaperQualityChecklist } from "./PaperQualityChecklist";
@@ -47,6 +48,11 @@ export function HomeClient({ content }: HomeClientProps) {
         />
 
         <SmartAiGuide activeMethod={activeMethod} />
+
+        <MentorshipPricing
+          whatsappNumber={content.mentor.whatsappNumber}
+          selectedMethodologyName={activeMethod.shortName}
+        />
 
         <BudgetPlanner activeMethod={activeMethod} />
 
