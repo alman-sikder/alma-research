@@ -96,23 +96,38 @@ STRICT RULES:
       { role: "user", parts: [{ text: message }] },
     ];
 
-    const geminiRes = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(
+    const requestBody = JSON.stringify({
+      systemInstruction: { parts: [{ text: systemPrompt }] },
+      contents,
+      generationConfig: {
+        temperature: 0.5,
+        maxOutputTokens: 700,
+      },
+    });
+
+    let geminiRes = await fetch(
+      `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${encodeURIComponent(
         apiKey
       )}`,
       {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          systemInstruction: { parts: [{ text: systemPrompt }] },
-          contents,
-          generationConfig: {
-            temperature: 0.5,
-            maxOutputTokens: 700,
-          },
-        }),
+        body: requestBody,
       }
     );
+
+    if (geminiRes.status === 404) {
+      geminiRes = await fetch(
+        `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(
+          apiKey
+        )}`,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: requestBody,
+        }
+      );
+    }
 
     if (!geminiRes.ok) {
       return NextResponse.json(
@@ -126,8 +141,12 @@ STRICT RULES:
     }
 
     const data = await geminiRes.json();
+    const parts = data?.candidates?.[0]?.content?.parts;
+    const replyText = Array.isArray(parts)
+      ? parts.map((p: { text?: string }) => p.text || "").join("").trim()
+      : "";
     const reply =
-      data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim() ||
+      replyText ||
       `I couldn't generate a response right now. Feel free to message Mentor Alman directly: ${waLink}`;
 
     return NextResponse.json({ reply });
